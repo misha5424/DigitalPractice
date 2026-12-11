@@ -1,0 +1,24 @@
+[project]
+name = "fastapi-ci-practice"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "misha5424",email = "72734853+misha5424@users.noreply.github.com"}
+]
+requires-python = "^3.11"
+dependencies = [
+    "fastapi (>=0.167.0,<0.168.0)",
+    "uvicorn[standard] (>=0.56.0,<0.57.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)",
+    "httpx (>=0.29.0,<0.30.0)",
+    "black (>=26.12.0,<27.0.0)"
+]
