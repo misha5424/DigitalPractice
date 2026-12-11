@@ -14,7 +14,7 @@ items_db: list[dict[str, str | None]] = []
 
 @app.get("/hello")
 def say_hello() -> dict[str, str]:
-    return {"message": "Hello, world!"}
+    return   {"message": "Hello, world!"}
 
 
 @app.get("/item/{name}")
